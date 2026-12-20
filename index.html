@@ -226,11 +226,12 @@
     animation: cardAppear 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
   }
 
-  .project-card:nth-child(1) { animation-delay: 0.08s; --accent-1: 168, 85, 247; --accent-2: 34, 211, 238; }
-  .project-card:nth-child(2) { animation-delay: 0.16s; --accent-1: 34, 211, 238; --accent-2: 59, 130, 246; }
-  .project-card:nth-child(3) { animation-delay: 0.24s; --accent-1: 139, 92, 246; --accent-2: 244, 114, 182; }
-  .project-card:nth-child(4) { animation-delay: 0.32s; --accent-1: 59, 130, 246; --accent-2: 168, 85, 247; }
-  .project-card:nth-child(5) { animation-delay: 0.40s; --accent-1: 148, 163, 184; --accent-2: 100, 116, 139; }
+  .project-card:nth-child(1) { animation-delay: 0.08s; --accent-1: 96, 165, 250; --accent-2: 167, 139, 250; }
+  .project-card:nth-child(2) { animation-delay: 0.16s; --accent-1: 168, 85, 247; --accent-2: 34, 211, 238; }
+  .project-card:nth-child(3) { animation-delay: 0.24s; --accent-1: 34, 211, 238; --accent-2: 59, 130, 246; }
+  .project-card:nth-child(4) { animation-delay: 0.32s; --accent-1: 139, 92, 246; --accent-2: 244, 114, 182; }
+  .project-card:nth-child(5) { animation-delay: 0.40s; --accent-1: 59, 130, 246; --accent-2: 168, 85, 247; }
+  .project-card:nth-child(6) { animation-delay: 0.48s; --accent-1: 148, 163, 184; --accent-2: 100, 116, 139; }
 
   @keyframes cardAppear {
     from { opacity: 0; transform: translateY(36px) scale(0.97); }
@@ -772,11 +773,23 @@
 
   <main class="projects-container">
 
-    <!-- 0. vindim: orbital defense (Самый новый) -->
+    <!-- 0. Тихая тропа (Самый новый) -->
     <div class="project-card">
       <div class="badge new">Самый новый продукт</div>
       <div class="cover-container">
-        <img src="cover5.PNG" width="1920" height="1080" alt="vindim: orbital defense" class="project-cover" fetchpriority="high" decoding="async" onerror="this.style.display='none'">
+        <img src="cover6.jpg" width="999" height="743" alt="Тихая тропа" class="project-cover" fetchpriority="high" decoding="async" onerror="this.style.display='none'">
+      </div>
+      <div class="project-content">
+        <h2 class="project-title">Тихая тропа</h2>
+        <p class="project-desc">зимняя ночная прогулка в 3D прямо в браузере: заснеженный лес, северное сияние, фонари вдоль тропы и тёплый огонёк лесного дома вдали. Загляни в избушку: открой дверь, погрейся у камина с живым огнём и посиди на диване под треск поленьев — один HTML-файл, без внешних ресурсов, на десктопе и в телефоне.</p>
+        <a href="https://vadimtychkov17-a11y.github.io/winter-forest" class="btn-play">Играть</a>
+      </div>
+    </div>
+
+    <!-- 1. vindim: orbital defense -->
+    <div class="project-card">
+      <div class="cover-container">
+        <img src="cover5.PNG" width="1920" height="1080" alt="vindim: orbital defense" class="project-cover" loading="lazy" decoding="async" onerror="this.style.display='none'">
       </div>
       <div class="project-content">
         <h2 class="project-title">vindim: orbital defense</h2>
